@@ -1,0 +1,9 @@
+Day 12 TF-IDF Accuracy: 0.9500
+Day 13 BERT Sentiment Accuracy: 0.5125
+Ticket Routing Accuracy: 0.8000
+
+Ticket Class Accuracy:
+Delivery: 0.0000
+General: 0.9846
+Product_Issue: 0.0000
+Refund_Payment: 0.0000

@@ -1,0 +1,7 @@
+Class,Baseline Accuracy,Augmented Accuracy,Is Rare Class
+Casual Shoes,89.26,91.73,False
+Shirts,68.12,71.52,False
+Sports Shoes,60.3,56.28,False
+Toner,0.0,0.0,True
+Tshirts,90.82,95.17,False
+Watches,99.18,96.71,False

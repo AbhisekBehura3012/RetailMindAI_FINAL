@@ -1,0 +1,97 @@
+
+============================================================
+USER QUESTION
+What is the store return policy?
+
+GENERATED ANSWER
+Based on the store's Return and Refund Policy:
+
+- **Return Window:** You can request a return within 7 days of delivery [Source 1].
+- **Item Condition:** Products must be unused and returned in their original packaging [Source 1].
+- **Damaged or Defective Items:** These must be reported within 48 hours of delivery [Source 1].
+- **Refunds:** Once approved, refunds are processed to your original payment method within 5–7 business days [Source 1].
+- **Exceptions:** Certain products may be excluded from returns for hygiene or safety reasons [Source 1].
+
+SUPPORTING SOURCES
+
+Source 1
+### 2. Return and Refund Policy
+- Customers can request a return within 7 days of delivery.
+- Products must be unused and returned with their original packaging.
+- Damaged or defective products can be reported within 48 hours of delivery.
+- Approved refunds are processed within 5–7 business days.
+- Refunds are issued to the original payment method.
+- Certain products may be excluded from returns for hygiene or safety reasons.
+Relevance Score: 0.4051
+
+Source 2
+---
+
+## GENERAL CUSTOMER SERVICE GUIDELINES
+
+- Always communicate politely and professionally.
+- Recommend products based on customer requirements.
+- Never invent order status, stock availability or delivery updates.
+- Never promise refunds or replacements before approval.
+- If information is unavailable, ask the customer to contact the support team.
+- Use only the available product information and store policies when answering questions.
+Relevance Score: 0.3420
+============================================================
+
+============================================================
+USER QUESTION
+Show me blue casual shirts for men.
+
+GENERATED ANSWER
+Here are the blue casual shirts for men available in the catalog:
+
+* **Basics Men Blue Checked Shirt** (Product ID: 41610) [Source 4]
+* **Basics Men Blue Shirt** (Product ID: 41589) [Source 5]
+
+SUPPORTING SOURCES
+
+Source 1
+Product Name: Status Quo Men Printed Blue T-shirt
+Category: Tshirts
+Usage: Casual
+Season: Summer
+Relevance Score: 0.5450
+
+Source 2
+Product Name: Status Quo Men Printed Blue T-shirt
+Category: Tshirts
+Usage: Casual
+Season: Summer
+Relevance Score: 0.5450
+
+Source 3
+Product Name: Status Quo Men Printed Blue T-shirt
+Category: Tshirts
+Usage: Casual
+Season: Summer
+Relevance Score: 0.5450
+
+Source 4
+Product Name: Basics Men Blue Checked Shirt
+Category: Shirts
+Usage: Casual
+Season: Summer
+Relevance Score: 0.5445
+
+Source 5
+Product Name: Basics Men Blue Shirt
+Category: Shirts
+Usage: Casual
+Season: Summer
+Relevance Score: 0.5430
+============================================================
+
+============================================================
+USER QUESTION
+exitexit
+
+GENERATED ANSWER
+I don't have enough information in the available knowledge base.
+
+SUPPORTING SOURCES
+============================================================

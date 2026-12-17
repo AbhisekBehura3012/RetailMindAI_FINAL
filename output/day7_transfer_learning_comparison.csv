@@ -1,0 +1,3 @@
+Model,Validation Loss,Validation Accuracy
+Day 6 From-Scratch CNN,0.5723381638526917,0.8075000047683716
+Day 7 MobileNetV2 Transfer Learning,0.14883923530578613,0.9574999809265137

@@ -1,0 +1,55 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Dataset files
+data/*.csv
+data/*.xlsx
+
+# Image dataset
+data/fashion-product-images-small/
+data/rossmann-store-sales/*.csv
+# Trained models
+models/*.pkl
+models/*.joblib
+models/*.keras
+!models/.gitkeep
+
+# Day 13 BERT models
+models/day13_bert_sentiment/
+models/day13_bert_ticket_routing/
+
+# Day 14 and Day 15 pretrained models
+models/day14_summarization/
+models/day15_stable_diffusion/
+
+# # Generated output files
+# output/*.png
+# output/*.jpg
+# output/*.jpeg
+# output/*.csv
+# output/*.txt
+# output/*.npz
+# output/*.mp4
+# output/*.gif
+# output/*.npz
+# output/day17_*.csv
+# output/day17_*.wav
+# Generated output directories
+output/*.mp4
+output/*.wav
+output/day16_variations/
+output/day17_catalog_embeddings.npz
+output/day17_support_reply.wav
+vector_store/
+
+# Generated model and evaluation images
+models/confusion_matrix.png

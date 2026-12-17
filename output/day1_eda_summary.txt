@@ -1,0 +1,13 @@
+========== DAY 1 EDA SUMMARY ==========
+Shape: (7043, 21)
+Rows: 7043
+Columns: 21
+Duplicate rows: 0
+Missing TotalCharges after numeric conversion: 11
+
+Churn Distribution:
+Churn
+No     5174
+Yes    1869
+
+Categorical Unique Value Counts:

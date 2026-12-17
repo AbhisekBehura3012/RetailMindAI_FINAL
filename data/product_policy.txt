@@ -1,0 +1,88 @@
+# RETAILMIND AI – PRODUCT CATALOG & STORE POLICIES
+
+## PRODUCT INFORMATION
+
+### 1. Wireless Bluetooth Headphones
+- Product ID: BTH100
+- Category: Electronics
+- Price: ₹2,499
+- Description: Wireless over-ear headphones with Bluetooth connectivity, noise isolation, built-in microphone and up to 30 hours of battery life.
+- Warranty: 1 year
+- Features: Comfortable ear cushions, USB-C charging, built-in microphone.
+
+### 2. Smart Fitness Watch
+- Product ID: SFW200
+- Category: Wearables
+- Price: ₹3,999
+- Description: Smart fitness watch with heart-rate monitoring, step tracking, sleep monitoring and smartphone notifications.
+- Warranty: 1 year
+- Features: Water-resistant design, activity tracking, multiple workout modes.
+
+### 3. Portable Bluetooth Speaker
+- Product ID: PBS300
+- Category: Electronics
+- Price: ₹1,799
+- Description: Compact portable Bluetooth speaker with clear sound, rechargeable battery and wireless connectivity.
+- Warranty: 6 months
+- Features: Portable design, USB-C charging, built-in rechargeable battery.
+
+### 4. Stainless Steel Water Bottle
+- Product ID: SWB400
+- Category: Home & Kitchen
+- Price: ₹699
+- Description: Reusable stainless steel insulated water bottle designed to maintain beverage temperature for several hours.
+- Warranty: 6 months
+- Features: Leak-resistant lid, reusable design, double-wall insulation.
+
+### 5. Ergonomic Office Chair
+- Product ID: EOC500
+- Category: Furniture
+- Price: ₹6,499
+- Description: Ergonomic office chair with adjustable height, breathable mesh back and lumbar support for comfortable desk work.
+- Warranty: 2 years
+- Features: Adjustable height, lumbar support, smooth-rolling wheels.
+
+---
+
+## STORE POLICIES
+
+### 1. Shipping Policy
+- Orders are processed within 1–2 business days.
+- Standard delivery usually takes 3–7 business days.
+- Delivery timelines may vary depending on the customer's location.
+- Customers receive tracking information after dispatch.
+- Free standard shipping is available on orders above ₹999.
+- Orders below ₹999 may incur a shipping charge of ₹50.
+
+### 2. Return and Refund Policy
+- Customers can request a return within 7 days of delivery.
+- Products must be unused and returned with their original packaging.
+- Damaged or defective products can be reported within 48 hours of delivery.
+- Approved refunds are processed within 5–7 business days.
+- Refunds are issued to the original payment method.
+- Certain products may be excluded from returns for hygiene or safety reasons.
+
+### 3. Warranty Policy
+- Warranty coverage depends on the individual product.
+- Electronics and wearables include a 1-year warranty unless specified otherwise.
+- Warranty covers manufacturing defects under normal usage.
+- Physical damage, accidental damage and unauthorized repairs are not covered.
+- Customers must provide proof of purchase when requesting warranty service.
+
+### 4. Customer Support
+- Email: support@retailmind.example
+- Support Hours: Monday–Saturday, 9:00 AM–6:00 PM.
+- Customers can contact support for order tracking, returns, refunds and product-related questions.
+- Customers should provide their order ID when requesting order assistance.
+- Support requests are generally answered within 24–48 business hours.
+
+---
+
+## GENERAL CUSTOMER SERVICE GUIDELINES
+
+- Always communicate politely and professionally.
+- Recommend products based on customer requirements.
+- Never invent order status, stock availability or delivery updates.
+- Never promise refunds or replacements before approval.
+- If information is unavailable, ask the customer to contact the support team.
+- Use only the available product information and store policies when answering questions.
